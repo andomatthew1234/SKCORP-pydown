@@ -1,5 +1,6 @@
 {
-  "Test App": "test.bat",
-  "Awesome App 1": "install_app1.bat",
-  "Super Tool 2": "setup_tool2.bat"
+  "The Cabinet": "cabinet_installer.bat",
+  "ConvertTLA": "converttla_installer.bat",
+  "NetDiagnose": "netdiagnose_installer.bat",
+  "EncryptCo": "encryptco_installer.bat"
 }
