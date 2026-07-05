@@ -1,6 +1,26 @@
 {
-  "The Cabinet": "cabinet_installer.bat",
-  "ConvertTLA": "converttla_installer.bat",
-  "NetDiagnose": "netdiagnose_installer.bat",
-  "EncryptCo": "encryptco_installer.bat"
+  "The Cabinet": {
+    "script": "cabinet_installer.bat",
+    "install_dir": "{DESKTOP}\\CABINET",
+    "target": "{DESKTOP}\\CABINET\\other\\welcome.py",
+    "desktop_lnk": "{DESKTOP}\\THE CABINET.lnk"
+  },
+  "ConvertTLA": {
+    "script": "converttla_installer.bat",
+    "install_dir": "{DESKTOP}\\ConvertTLA",
+    "target": "{DESKTOP}\\ConvertTLA\\tla-main\\installer.bat",
+    "desktop_lnk": ""
+  },
+  "NetDiagnose": {
+    "script": "netdiagnose_installer.bat",
+    "install_dir": "{DESKTOP}\\NetDiagnose",
+    "target": "{DESKTOP}\\NetDiagnose\\setup.py",
+    "desktop_lnk": ""
+  },
+  "EncryptCo": {
+    "script": "encryptco_installer.bat",
+    "install_dir": "{USERPROFILE}\\EncryptCo",
+    "target": "{USERPROFILE}\\EncryptCo\\run.bat",
+    "desktop_lnk": ""
+  }
 }
